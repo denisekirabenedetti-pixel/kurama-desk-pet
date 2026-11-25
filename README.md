@@ -30,7 +30,7 @@ e va a dormire quando si spegne la luce.
 
 Il prototipo è simulato su Wokwi: [link al progetto Wokwi(https://wokwi.com/projects/479754172387284993)]
 
-![Schema](docs/schema.png)
+![Schema](docs/schema.png.png)
 
 | Componente | Pin ESP32 |
 |---|---|
